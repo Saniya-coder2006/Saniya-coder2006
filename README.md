@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Saniya Dhami 👋
 
-<!--
-**Saniya-coder2006/Saniya-coder2006** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### B.Tech CSE Student | Full Stack Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science student interested in
+building web applications and solving real-world problems.
+
+🎓 B.Tech in Computer Science Engineering
+💻 Interested in Full Stack Development
+🚀 Building practical projects
+🌱 Always learning and improving
+
+## 🛠️ Technical Skills
+
+- Languages: JavaScript, Java, Python
+- Frontend: HTML, CSS, React.js
+- Backend: Node.js, Express.js
+- Database: MongoDB, MySQL
+- Tools: Git, GitHub, VS Code
+
+## 🚀 Featured Projects
+
+- CollabSpace – Collaborative coding platform
+- More projects coming soon!
+
+## 🤝 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/saniya-dhami-0b33a932a/
+- GitHub: https://github.com/Saniya-coder2006/
